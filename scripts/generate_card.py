@@ -31,16 +31,15 @@ OUT_PATH = os.environ.get("OUT_PATH", "assets/profile.svg")
 # ---------------------------------------------------------------------------
 PROFILE_FIELDS = [
     ("Role", "informatics student"),
-    ("Focus", "junior web developer & cybersecurity enthusiast"),
-    ("Stack.Frontend", "html, css, javascript"),
+    ("Focus", "React, Vue, Swift"),
+    ("Stack.Frontend", "html, css, javascript, tailwind"),
     ("Stack.Backend", "php, laravel, codeigniter"),
-    ("Stack.Scripting", "python"),
-    ("Stack.Database", "mysql"),
+    ("Stack.Scripting", "python, bash"),
+    ("Stack.Database", "mysql, mariadb"),
     ("Stack.Security", "burp suite"),
     ("Environment", "linux, git, github, vscode"),
-    ("Interests", "cybersecurity"),
-    ("Contact.GitHub", f"github.com/{LOGIN}"),
-    ("Contact.Telegram", "t.me/pangeran1337"),
+    ("Interests", "frontend, web development, cybersecurity"),
+    ("Contact.GitHub", "github.com/NaufallJPEG"),
 ]
 
 # ---- Kali color scheme -----------------------------------------------------
