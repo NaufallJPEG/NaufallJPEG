@@ -11,7 +11,6 @@
 
 - 💬 Ask me about **react,vue,swift**
 
-- 📫 How to reach me **naufalabrar863@gmail.com**
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
